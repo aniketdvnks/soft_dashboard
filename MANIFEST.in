@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include soft_dashboard *.css
+recursive-include soft_dashboard *.csv
+recursive-include soft_dashboard *.html
+recursive-include soft_dashboard *.ico
+recursive-include soft_dashboard *.js
+recursive-include soft_dashboard *.json
+recursive-include soft_dashboard *.md
+recursive-include soft_dashboard *.png
+recursive-include soft_dashboard *.py
+recursive-include soft_dashboard *.svg
+recursive-include soft_dashboard *.txt
+recursive-exclude soft_dashboard *.pyc

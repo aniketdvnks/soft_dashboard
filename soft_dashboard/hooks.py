@@ -24,7 +24,7 @@ app_license = "MIT"
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "soft_dashboard/public/scss/website"
-
+update_website_context = 'soft_dashboard.www.soft_dashboard.get_context'
 # include js, css files in header of web form
 # webform_include_js = {"doctype": "public/js/doctype.js"}
 # webform_include_css = {"doctype": "public/css/doctype.css"}
